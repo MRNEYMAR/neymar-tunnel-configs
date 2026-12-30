@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "message": "Server list updated!",
+  "servers": [
+    {
+      "id": "srv-1",
+      "name": "Server 1 (Trojan TLS)",
+      "protocol": "trojan",
+      "host": "nginx.vincentodhiambo.online",
+      "port": 443,
+      "path": "/trojan",
+      "sni": "nginx.vincentodhiambo.online",
+      "tls": true,
+      "password": "your-trojan-password",
+      "uuid": "",
+      "ssh_user": "",
+      "ssh_pass": ""
+    },
+    {
+      "id": "srv-2",
+      "name": "External VPS (VLESS WS)",
+      "protocol": "vless",
+      "host": "any-other-vps.com",
+      "port": 443,
+      "path": "/vless",
+      "sni": "any-other-vps.com",
+      "tls": true,
+      "password": "",
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "ssh_user": "",
+      "ssh_pass": ""
+    },
+    {
+      "id": "srv-3",
+      "name": "External SSH-WS (80)",
+      "protocol": "ssh-ws",
+      "host": "another-vps.net",
+      "port": 80,
+      "path": "/",
+      "sni": "",
+      "tls": false,
+      "password": "",
+      "uuid": "",
+      "ssh_user": "username",
+      "ssh_pass": "password"
+    }
+  ]
+}
